@@ -29,7 +29,14 @@ I'm learning, building, experimenting, and turning big ideas into real projects.
 
 ### 💻 My Tech Wardrobe
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-DB7093?style=for-the-badge&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-DB7093?style=for-the-badge\&logo=javascript\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/HTML5-F4A6C1?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-F4A6C1?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-C71585?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-C71585?style=for-the-badge\&logo=css3\&logoColor=white)"/> \</p>
+
+<p align="center">
+  ![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-DB7093?style=for-the-badge&logo=javascript&logoColor=white)
+  ![HTML5](https://img.shields.io/badge/HTML5-F4A6C1?style=for-the-badge&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-C71585?style=for-the-badge&logo=css3&logoColor=white)
+</p>
+
 
 ---
 
