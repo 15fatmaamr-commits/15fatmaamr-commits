@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="pink-banner.png" alt="A little ambition looks good on me" width="100%" />
+</p>
+
+
 # A-little-ambition-looks-good-on-me.-
 # 💗 Hey, I'm Fatma!
 
