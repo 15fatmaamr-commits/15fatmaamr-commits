@@ -63,12 +63,17 @@ I'm learning, building, experimenting, and turning big ideas into real projects.
 
 ---
 
+
 ### 💌 Find Me Here
 
-\<p align="center">   \<a href="[https://github.com/15fatmaamr-commits](https://github.com/15fatmaamr-commits)">     \<img src="[https://img.shields.io/badge/GitHub-My%20Little%20Corner-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-My%20Little%20Corner-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-My%20Little%20Corner-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/15fatmaamr-commits)
 
-\<p align="center">   \<b>♡ Big dreams. Bold ideas. Pink everything. ♡\</b> \</p>
+---
 
-\<p align="center">
-&#x20; \<i>A little ambition looks good on me. ♡\</i>
-\</p>
+<p align="center">
+  ♡ Big dreams. Bold ideas. Pink everything. ♡
+</p>
+
+<p align="center">
+  *A little ambition looks good on me. ♡*
+</p>
