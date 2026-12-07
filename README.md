@@ -3,7 +3,6 @@
 </p>
 
 
-# A-little-ambition-looks-good-on-me.-
 # 💗 Hey, I'm Fatma!
 
 ### 🎀 Computer Engineering Student | Future Software Engineer
