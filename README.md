@@ -7,9 +7,11 @@
 
 ### 🎀 Computer Engineering Student | Future Software Engineer
 
-\<p align="center">   \<i>A little ambition looks good on me. ♡\</i> \</p>
 
-\<p align="center">   Pretty in pink, powered by code, and always dreaming bigger. ✨ \</p>
+> *A little ambition looks good on me. ♡*
+
+Pretty in pink, powered by code, and always dreaming bigger. ✨
+
 
 ---
 
