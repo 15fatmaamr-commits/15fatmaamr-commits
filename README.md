@@ -43,7 +43,7 @@ My next goal is a cybersecurity internship where I can apply my engineering skil
 - Secure client–server applications
 - Security monitoring and incident investigation
 
-I'll share hands-on projects and technical write-ups here as I complete them.
+Follow my [Her Cybersecurity Era learning journal](https://github.com/15fatmaamr-commits/Her-Cybersecurity-Era) for my 2027 roadmap, lab reflections and projects as I complete them.
 
 ---
 
